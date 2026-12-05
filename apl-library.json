@@ -1,0 +1,20 @@
+{
+  "name": "httpr",
+  "package": "httpr",
+  "version": "1.0.0",
+  "title": "مكتبة httpr — مكتبة httpr للغة APL للغة APL",
+  "description": "مكتبة httpr للغة APL. كلمات عربية للغة APL تلف حزمة httpr.",
+  "entry": "httpr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "httpr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "httpr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-httpr"
+}
