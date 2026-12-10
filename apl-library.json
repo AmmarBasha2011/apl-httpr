@@ -3,7 +3,7 @@
  "package": "httpr",
  "version": "1.0.0",
  "title": "مكتبة httpr للغة APL",
- "description": "مكتبة httpr للغة APL. كلمات عربية للغة APL تلف حزمة httpr.",
+ "description": "عميل HTTP سريع في بايثون بأسماء عربية: حالات الاستجابة ومعالجة أخطاء الإغلاق.",
  "entry": "httpr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
